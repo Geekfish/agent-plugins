@@ -4,7 +4,7 @@ If the selected kind is `opencode`, use this file. Do not use it for other kinds
 
 ## Model and effort
 
-Resolve both a model and reasoning effort before you create the work tab. Use values that the user already gave. Otherwise ask for the missing value. List the models and their efforts:
+Resolve both a model and reasoning effort before you create the work tab. Use the values from step 2a. Otherwise ask for the missing value. List the models and their efforts:
 
 ```bash
 opencode api model.list | jq -r '.data[] | "\(.providerID)/\(.id)  \(.name)  [\([.variants[]?.id]|join(","))]"'

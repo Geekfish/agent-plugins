@@ -12,9 +12,13 @@
 #                A top-level tracker key sets the default for all workspaces.
 #   agent        Optional. Agent kind for new tabs, e.g. "opencode". Default "claude".
 #                A top-level agent key sets the default for all workspaces.
+#   model, effort Optional. Default model and effort for that agent, e.g. "Opus 5.5" and "high".
+#                The user's request overrides them. Top-level keys set the default.
 
 # tracker = "github"
 # agent = "opencode"
+# model = "Opus 5.5"
+# effort = "high"
 
 [[workspace]]
 label = "Orchestrator"
