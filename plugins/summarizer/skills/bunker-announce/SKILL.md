@@ -1,6 +1,6 @@
 ---
 name: bunker-announce
-description: Team update or Slack hype post on shipped work as an SFW doom post: vague briefings, urgent warnings, prep lists. Use for "bunker mode", "panic post" or "announce X like a doomer".
+description: Team update or Slack hype post on shipped work as an SFW doom post (vague briefings, warnings, prep lists). Use for "bunker mode", "panic post" or "announce X like a doomer".
 ---
 
 # Bunker Announce
