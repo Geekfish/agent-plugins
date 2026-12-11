@@ -6,7 +6,7 @@ Skills and plugins for coding agents. One marketplace serves Claude Code, Codex 
 |---|---|---|
 | [disk-cleanup](plugins/disk-cleanup/README.md) | `free-disk-space` | Finds what fills a Mac disk with a read-only survey, then gives a ranked cleanup plan with sizes, commands and risks. Deletes only the items you approve. |
 | [herdr-extensions](plugins/herdr-extensions/README.md) | `herdr-new-task` | Starts a [Herdr](https://herdr.dev/) tab with an agent already primed on a task. Reads Linear or GitHub tickets, chat threads or a plain description. |
-| [summarizer](plugins/summarizer/README.md) | `clickbait-announce`, `genz-announce`, `brainrot-announce`, `british-slang-announce` | Turns shipped work into a Slack announcement in clickbait, Gen Z slang, meme brainrot or British slang style, built only from real commits, tickets and links. |
+| [summarizer](plugins/summarizer/README.md) | `clickbait-announce`, `genz-announce`, `brainrot-announce`, `british-slang-announce`, `bunker-announce` | Turns shipped work into a Slack announcement in clickbait, Gen Z slang, meme brainrot, British slang or bunker-mode panic style, built only from real commits, tickets and links. |
 
 ## Install
 
