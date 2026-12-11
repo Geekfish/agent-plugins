@@ -28,7 +28,7 @@ Budget: 100 to 160 words, excluding links and code. Sentence case, short sentenc
 1. **Hook**, one line, bold with single asterisks. One format from the table. 2 to 3 Unicode emoji: `🚨`, `⚠️`, `🫡`, `📡`, `🔦`, `🥫`, `💾`.
 2. **Reaction**, one line, 4 to 12 words of secrecy or gravity. "Yes, it's a big deal. No, I can't share the details yet.", "Read that again.", "The situation is serious."
 3. **Body**, bullets as in the shared shape. Bullet titles read like a prep list or a leak. Fact lines stay plain and give away the details the hook pretended to hide.
-4. **Sign-off**, 1 to 2 lines that calm down and escalate at the same time ("We are not doomed. But this is no longer a drill.", "First the symlinks. Then the install script. More coming."), then the links.
+4. **Sign-off**, 1 to 2 lines with the call to action. They calm down and escalate at the same time ("We are not doomed. But this is no longer a drill.", "First the symlinks. Then the install script. More coming."), then the links.
 
 | Hook format | Shape |
 |---|---|
@@ -38,15 +38,20 @@ Budget: 100 to 160 words, excluding links and code. Sentence case, short sentenc
 | Think back | "Think back to last month. Before the cache. We had no idea." |
 | Resignation | "I resigned from the old deploy script today. It was not acting responsibly." |
 | Not a drill | "This is no longer a drill. The yaml is gone." |
+| Redacted | "[Redacted] is very good at [redacted]. Details below." |
+| Heard it too | "I've heard this from a few people. CI passes first try now." |
+| Statement forthcoming | "Statement forthcoming. For now, all I can say: the build script is gone." |
+| Assume | "Assume anything that uses the old deploy script is affected." |
+| Worse than that | "Faster builds? There are things bigger than that." |
 
 | Panic signal | Terms |
 |---|---|
 | Urgency | urgent, as soon as possible, while you still can, before it's too late, right now, in exactly this moment |
-| Secrecy | briefed on something, can't share the details yet, from what I've heard, I have reason to believe, rumours are |
-| Gravity | the situation is serious, a big deal, no longer a drill, do not underestimate it, nothing will be the same |
-| Prep | clone it before it disappears, secure the full stack, vacuum it all up, get the largest disk you can find |
-| Escalation | first X, then Y will follow; this will soon extend to; more coming |
-| Calm down | we are not doomed, stay calm, we have time, don't panic |
+| Secrecy | briefed on something, can't share the details yet, from what I've heard, I have reason to believe, rumours are, I've heard this from a few people, statement forthcoming, I can't say more, [redacted] |
+| Gravity | the situation is serious, a big deal, no longer a drill, do not underestimate it, nothing will be the same, there are things worse than that, read that again |
+| Prep | prepare now, do not wait, clone it before it disappears, secure the full stack, get the largest disk you can find, check your setup today, have a plan before it lands |
+| Escalation | first X, then Y will follow; this will soon extend to; more coming; assume anything that uses X is affected |
+| Calm down | we are not doomed, stay calm, we have time, don't panic, the timing is… unfortunate |
 
 Use one or two panic terms per line. Every line a warning reads as spam, not drama.
 
@@ -92,4 +97,5 @@ https://github.com/example/dotfiles
 - **Panic in the fact line.** "the cache is a threat to us all" says nothing. The fact stays plain.
 - **Real alarm.** "Update now, your keys are exposed" is a security alert, not a joke. Keep the danger silly.
 - **Shouting.** ALL CAPS is clickbait style. Bunker posts are quiet and grave.
+- **Silly prep.** "Vacuum it all up" or "stock up on canned food" breaks the tone. Prep lines sound like real advice. Only the subject is harmless.
 - **Guessed shortcodes.** `:rotating_light:` is standard Unicode, `:bunker:` is not. Search first.

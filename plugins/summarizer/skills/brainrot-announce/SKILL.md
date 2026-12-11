@@ -24,7 +24,7 @@ Budget: 100 to 160 words, excluding links and code. Fixed shape, this order:
 1. **Hook**, one line, bold with single asterisks. One format from the table. 2 to 3 Unicode emoji that match the meme: `🐊✈️`, `🦈👟`, `🗿`, `🚽`, `🧠`, `💀`, `🙌`.
 2. **Reaction**, one line, 2 to 6 words from the reactions row. "chat is this real 💀", "erm what the sigma", "6 7 🙌".
 3. **Body**, bullets as in the shared shape. Bullet titles carry the memes. Fact lines carry none.
-4. **Sign-off**, 1 to 2 lines ("lock in and drop bugs in the thread", "tung tung tung sahur 🪵"), then the links.
+4. **Sign-off**, 1 to 2 lines with the call to action ("lock in and drop bugs in the thread", "tung tung tung sahur 🪵"), then the links.
 
 | Hook format | Shape |
 |---|---|

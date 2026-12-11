@@ -24,7 +24,7 @@ Budget: 120 to 180 words, excluding links and code. Fixed shape, this order:
 1. **Title**, one line. One hook device from the table. 1 to 3 words in ALL CAPS. 2 to 4 Unicode emoji. Ends with one tag from the tag table.
 2. **Thumbnail**, one line. 3 to 6 words in caps, opened by one thumbnail pointer: `🔴➡️`, `👉`, `🫵`, `⭕👀`, `⬇️😱`. Vary it across posts. Not `🚩`, that reads as a warning.
 3. **Body**, bullets as in the shared shape. Bullet titles use clickbait phrasing.
-4. **CTA**, creator sign-off ("SMASH that :eyes:", "link in bio 👇"), then the links.
+4. **CTA**, creator sign-off with the call to action ("SMASH that :eyes:", "link in bio 👇"), then the links.
 
 | Hook device | Shape |
 |---|---|
