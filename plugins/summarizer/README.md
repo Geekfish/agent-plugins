@@ -62,9 +62,24 @@ bare gassed, innit 🙌
 `chezmoi apply` writes real files instead of 20 hand-made links.
 ```
 
+## bunker-announce
+
+Writes the post like an urgent tech vaguepost: "do not ignore this", "just came off a call", prep lists of things to secure "while you still can". The tone is grave, the danger is your old code. The post stays safe for work: no claims of real risk, no harmful prep steps, no real disasters, governments or named people. For a real security fix or incident, the skill stops and suggests another style.
+
+Ask for example: "bunker mode announcement for my work on the dotfiles repo" or "announce ABC-123 like a doomer".
+
+```
+*Do not ignore this. Do not underestimate it. The symlinks are gone.* 🚨🫡🦀
+
+Yes, it's a big deal. No, I can't share the details yet.
+
+• :rotating_light: *20 links. Gone. Overnight.* :eyes:
+`chezmoi apply` writes real files instead of 20 hand-made links.
+```
+
 ## The `--calm` flag
 
-All skills accept `--calm`. The post keeps the same shape with one emoji per line. In clickbait-announce, only the title uses ALL CAPS. In genz-announce, brainrot-announce and british-slang-announce, only the hook and bullet titles use slang or memes.
+All skills accept `--calm`. The post keeps the same shape with one emoji per line. In clickbait-announce, only the title uses ALL CAPS. In genz-announce, brainrot-announce, british-slang-announce and bunker-announce, only the hook and bullet titles use slang, memes or panic.
 
 ## Shared rules
 
