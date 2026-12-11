@@ -24,7 +24,7 @@ Budget: 100 to 160 words, excluding links and code. Tea emoji (`☕`, `🫖`, `:
 1. **Hook**, one line, all lowercase, bold with single asterisks. One format from the table. 2 to 3 Unicode emoji: `🇬🇧`, `💂`, `🌧️`, `🚌`, `🍪`, `☕`, `🫖`.
 2. **Reaction**, one line, 2 to 6 words. "bare gassed, innit 🙌", "absolute scenes 😤", "swear down".
 3. **Body**, bullets as in the shared shape. Bullet titles carry the slang. At most one slang term on a fact line.
-4. **Sign-off**, 1 to 2 lines ("safe bruv, bugs in the thread", "kettle's on ☕"), then the links.
+4. **Sign-off**, 1 to 2 lines with the call to action ("safe bruv, bugs in the thread", "kettle's on ☕"), then the links.
 
 | Hook format | Shape |
 |---|---|

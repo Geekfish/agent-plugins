@@ -83,7 +83,7 @@ All skills accept `--calm`. The post keeps the same shape with one emoji per lin
 
 ## Shared rules
 
-The skills share fact collection, emoji harvest, bullet shape, the `--calm` flag and the safe-for-work rules. They live in [references/announce-rules.md](references/announce-rules.md). Each skill adds its own budget, line formats and term tables.
+The skills share fact collection, the call to action, emoji harvest, bullet shape, the `--calm` flag and the safe-for-work rules. They live in [references/announce-rules.md](references/announce-rules.md). Each skill adds its own budget, line formats and term tables.
 
 ## Requirements
 

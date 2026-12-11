@@ -1,6 +1,6 @@
 {
   "name": "summarizer",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Turn shipped work into short Slack announcements built from real commits and tickets, in YouTube clickbait style, Gen Z slang, meme brainrot, British slang or bunker-mode panic.",
   "author": {
     "name": "Eleni Lixourioti"

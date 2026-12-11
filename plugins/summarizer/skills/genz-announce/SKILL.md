@@ -24,7 +24,7 @@ Budget: 100 to 160 words, excluding links and code. Fixed shape, this order:
 1. **Hook**, one line, all lowercase, bold with single asterisks. One format from the table. 2 to 3 Unicode emoji, `💀`, `😭`, `💅`, `✨`, `🔥` and `🐐` hit hardest.
 2. **Reaction**, one line, 2 to 6 words. "the way i screamed 😭", "im not even joking rn", "chat is this real 💀".
 3. **Body**, bullets as in the shared shape. Bullet titles carry the slang. At most one slang term on a fact line.
-4. **Sign-off**, 1 to 2 lines ("rate it 1 to 10 in the thread", "ok bye 💅"), then the links.
+4. **Sign-off**, 1 to 2 lines with the call to action ("rate it 1 to 10 in the thread", "ok bye 💅"), then the links.
 
 | Hook format | Shape |
 |---|---|
