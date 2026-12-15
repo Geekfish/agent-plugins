@@ -41,6 +41,16 @@
       "category": "productivity"
     },
     {
+      "name": "sound-packs",
+      "source": "./plugins/sound-packs",
+      "description": "Cut and restore voice clips for notification sound packs. Compare edits by ear and reproduce approved clips.",
+      "author": {
+        "name": "Eleni Lixourioti"
+      },
+      "keywords": ["audio", "speech", "ffmpeg", "peon-ping"],
+      "category": "productivity"
+    },
+    {
       "name": "summarizer",
       "source": "./plugins/summarizer",
       "description": "Turn shipped work into short Slack announcements built from real commits and tickets, in YouTube clickbait style, Gen Z slang, meme brainrot, British slang or bunker-mode panic.",

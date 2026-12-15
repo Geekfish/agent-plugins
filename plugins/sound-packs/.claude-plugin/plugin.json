@@ -1,0 +1,9 @@
+{
+  "name": "sound-packs",
+  "version": "1.0.0",
+  "description": "Cut and restore voice clips for notification sound packs. Compare edits by ear and reproduce approved clips.",
+  "author": {
+    "name": "Eleni Lixourioti"
+  },
+  "keywords": ["audio", "speech", "ffmpeg", "peon-ping"]
+}

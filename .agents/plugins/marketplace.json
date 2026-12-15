@@ -30,6 +30,18 @@
       "category": "Productivity"
     },
     {
+      "name": "sound-packs",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sound-packs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "summarizer",
       "source": {
         "source": "local",

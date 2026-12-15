@@ -1,0 +1,22 @@
+{
+  "name": "sound-packs",
+  "version": "1.0.0",
+  "description": "Cut and restore voice clips for notification sound packs. Compare edits by ear and reproduce approved clips.",
+  "author": {
+    "name": "Eleni Lixourioti"
+  },
+  "keywords": ["audio", "speech", "ffmpeg", "peon-ping"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Sound Packs",
+    "shortDescription": "Master short voice clips for notifications",
+    "longDescription": "Repair cuts, reduce background noise and balance voice levels. Compare alternatives and verify the approved sound pack.",
+    "developerName": "Eleni Lixourioti",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": [
+      "Make the voices in my peon-ping pack more consistent without losing their distortion.",
+      "Fix the cut-off ending and let me compare both versions."
+    ]
+  }
+}

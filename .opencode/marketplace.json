@@ -16,6 +16,13 @@
       ]
     },
     {
+      "name": "sound-packs",
+      "source": "./plugins/sound-packs",
+      "skills": [
+        "skills"
+      ]
+    },
+    {
       "name": "summarizer",
       "source": "./plugins/summarizer",
       "skills": [
