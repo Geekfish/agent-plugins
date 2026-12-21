@@ -47,18 +47,18 @@ chat is this real 💀 6 7 🙌
 `chezmoi apply` writes real files instead of 20 hand-made links.
 ```
 
-## british-slang-announce
+## roadman-announce
 
-Writes the post in current UK youth slang: innit, bruv, bare, allow it, gassed. The post stays safe for work: no mild swearing such as "bloody", no looks, drink or street slang, no accent spelling, and roast slang targets code, never people.
+Writes the post in London roadman slang: wagwan, say less, light work, innit, bruv. Requests for "British slang" use this style too. The post uses only a fixed list of safe terms: no crime, drug or sex slang, no words with a hidden second meaning, no accent spelling, and roast slang targets code, never people.
 
-Ask for example: "British slang announcement for my work on the dotfiles repo" or "announce ABC-123 in British slang".
+Ask for example: "roadman announcement for my work on the dotfiles repo" or "announce ABC-123 in British slang".
 
 ```
-*allow it, the symlinks are gone* 🇬🇧💂🦀
+*wagwan, the symlinks are gone* 🍗🔥🦀
 
-bare gassed, innit 🙌
+light work, man's gassed 🙌
 
-• :rocket: *symlink spaghetti got rinsed* :sparkles:
+• :rocket: *symlink spaghetti got rinsed* :fire:
 `chezmoi apply` writes real files instead of 20 hand-made links.
 ```
 
@@ -79,7 +79,7 @@ Yes, it's a big deal. No, I can't share the details yet.
 
 ## The `--calm` flag
 
-All skills accept `--calm`. The post keeps the same shape with one emoji per line. In clickbait-announce, only the title uses ALL CAPS. In genz-announce, brainrot-announce, british-slang-announce and bunker-announce, only the hook and bullet titles use slang, memes or panic.
+All skills accept `--calm`. The post keeps the same shape with one emoji per line. In clickbait-announce, only the title uses ALL CAPS. In genz-announce, brainrot-announce, roadman-announce and bunker-announce, only the hook and bullet titles use slang, memes or panic.
 
 ## Shared rules
 
