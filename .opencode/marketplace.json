@@ -27,6 +27,9 @@
       "source": "./plugins/summarizer",
       "skills": [
         "skills"
+      ],
+      "shared_files": [
+        "references/announce-rules.md"
       ]
     }
   ]
