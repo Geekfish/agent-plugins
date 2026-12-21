@@ -33,20 +33,21 @@ codex plugin add summarizer@geekfish
 
 ### OpenCode
 
-With OpenCode v2, add the catalogues you want to your project's `opencode.jsonc`:
+With OpenCode v2, add the catalogues you want to your project or global `opencode.jsonc`:
 
 ```jsonc
 {
   "$schema": "https://opencode.ai/config.json",
   "skills": [
+    "https://geekfish.github.io/agent-plugins/skills/disk-cleanup/",
+    "https://geekfish.github.io/agent-plugins/skills/herdr-extensions/",
+    "https://geekfish.github.io/agent-plugins/skills/sound-packs/",
     "https://geekfish.github.io/agent-plugins/skills/summarizer/"
   ]
 }
 ```
 
-The other catalogue directories are `disk-cleanup/`, `herdr-extensions/` and `sound-packs/` under the same `skills/` URL. For a personal selection, use an untracked `.opencode/opencode.jsonc` in the project instead.
-
-The catalogues publish from `main` once GitHub Pages is enabled with **GitHub Actions** as the source. Skill versions change automatically when published files change. Run `/reload` to refresh an open OpenCode session.
+Run `/reload` to refresh an open OpenCode session.
 
 ## Layout
 
