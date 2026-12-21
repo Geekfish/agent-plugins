@@ -33,14 +33,27 @@ codex plugin add summarizer@geekfish
 
 ### OpenCode
 
-OpenCode reads the catalog in `.opencode/marketplace.json` through a separate plugin manager. It needs its own install process.
+With OpenCode v2, add the catalogues you want to your project's `opencode.jsonc`:
+
+```jsonc
+{
+  "$schema": "https://opencode.ai/config.json",
+  "skills": [
+    "https://geekfish.github.io/agent-plugins/skills/summarizer/"
+  ]
+}
+```
+
+The other catalogue directories are `disk-cleanup/`, `herdr-extensions/` and `sound-packs/` under the same `skills/` URL. For a personal selection, use an untracked `.opencode/opencode.jsonc` in the project instead.
+
+The catalogues publish from `main` once GitHub Pages is enabled with **GitHub Actions** as the source. Skill versions change automatically when published files change. Run `/reload` to refresh an open OpenCode session.
 
 ## Layout
 
 ```text
 .claude-plugin/marketplace.json   Claude Code catalog
 .agents/plugins/marketplace.json  Codex catalog
-.opencode/marketplace.json        OpenCode catalog
+.opencode/marketplace.json        Source manifest for the OpenCode catalogues
 plugins/<plugin>/
   .claude-plugin/plugin.json      Claude Code manifest
   .codex-plugin/plugin.json       Codex manifest
